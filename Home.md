@@ -10,7 +10,7 @@ Welcome to the Prompt-Engineering wiki!
 *   [Detailed Template 2](Detailed-Template-2)
 Detailed-Template-2
 
- 
+ ---
 ### 💻 Projects
 
 *   [Coherence-Engine-‐Next-Steps]("Coherence-Engine"-‐Next-Steps)
