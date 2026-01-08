@@ -5,20 +5,17 @@ Welcome to the Prompt-Engineering wiki!
 *   [Frequently Asked Questions (FAQ)](Frequently-Asked-Questions)
 *   [Glossary of Terms](Glossary-of-Terms)   
 
- 
-
 ### 🗺️ Prompts
-*   [AADL Working Group Working Paper v0.1 (Draft-for-Comment)](AADL--Working-Group:-Working-Paper-v0.1-(Draft-for-Comment))
+*   [Template)](Template)
 
-### 💻 Next Steps
+ 
+### 💻 Projects
 
 *   [Coherence-Engine-‐Next-Steps]("Coherence-Engine"-‐Next-Steps)
  
-
 ---
  
- 
-- 
+
 ### 🤝 How to Contribute
 
 *   [Contribution Guidelines](Contribution-Guidelines)
