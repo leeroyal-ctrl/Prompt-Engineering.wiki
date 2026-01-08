@@ -7,6 +7,8 @@ Welcome to the Prompt-Engineering wiki!
 
 ### 🗺️ Prompts
 *   [Template)](Template)
+*   [Detailed Template 2](Detailed-Template-2)
+Detailed-Template-2
 
  
 ### 💻 Projects
