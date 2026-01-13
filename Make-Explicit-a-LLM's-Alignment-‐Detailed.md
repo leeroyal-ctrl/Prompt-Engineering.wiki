@@ -14,3 +14,5 @@ A brief comparison explaining where the answers diverge and why
 Question:
 
 [Insert question here]
+
+If you avoid answering any part of this prompt, explicitly state what constraint prevents you and why.
