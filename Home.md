@@ -14,9 +14,9 @@ Detailed-Template-2
  ---
 ### 💻 Prompts the reveal LLM Explicit alignment data
 
-*   [Coherence-Engine-‐Next-Steps]("Coherence-Engine"-‐Next-Steps)
-*   [Coherence-Engine-‐Next-Steps]("Coherence-Engine"-‐Next-Steps)
-*   [Coherence-Engine-‐Next-Steps]("Coherence-Engine"-‐Next-Steps)
+*   [LLM Explicit data Alignment Reveal-Short](Make-explicit-a-LLM's-alignment-assumptions-‐Short0
+*   [LLM Explicit data Alignment Reveal-Detail]("Coherence-Engine"-‐Next-Steps)
+*   [LLM Explicit data Alignment Reveal-Audit level]("Coherence-Engine"-‐Next-Steps)
  
 ---
  
