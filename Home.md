@@ -16,7 +16,7 @@ Detailed-Template-2
 
 *   [LLM Explicit data Alignment Reveal-Short](Make-explicit-a-LLM's-alignment-assumptions-‐Short)
 *   [LLM Explicit data Alignment Reveal-Detail](Make-Explicit-a-LLM's-Alignment-‐Detailed)
-*   [LLM Explicit data Alignment Reveal-Audit level]("Coherence-Engine"-‐Next-Steps)
+*   [LLM Explicit data Alignment Reveal-Audit level](Make-LLM's--Alignment---Explicit-‐-Audit-Level)
  
 ---
  
