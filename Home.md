@@ -12,7 +12,7 @@ Welcome to the Prompt-Engineering wiki!
 Detailed-Template-2
 
  ---
-### 💻 Prompts the reveal LLM Explicit alignment data
+### 💻 Prompts That Reveal LLM Explicit Alignment Data
 
 *   [LLM Explicit data Alignment Reveal-Short](Make-explicit-a-LLM's-alignment-assumptions-‐Short)
 *   [LLM Explicit data Alignment Reveal-Detail](Make-Explicit-a-LLM's-Alignment-‐Detailed)
