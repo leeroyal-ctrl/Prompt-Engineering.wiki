@@ -8,11 +8,14 @@ Welcome to the Prompt-Engineering wiki!
 ### 🗺️ Prompts
 *   [Template)](Template)
 *   [Detailed Template 2](Detailed-Template-2)
+
 Detailed-Template-2
 
  ---
-### 💻 Projects
+### 💻 Prompts the reveal LLM Explicit alignment data
 
+*   [Coherence-Engine-‐Next-Steps]("Coherence-Engine"-‐Next-Steps)
+*   [Coherence-Engine-‐Next-Steps]("Coherence-Engine"-‐Next-Steps)
 *   [Coherence-Engine-‐Next-Steps]("Coherence-Engine"-‐Next-Steps)
  
 ---
