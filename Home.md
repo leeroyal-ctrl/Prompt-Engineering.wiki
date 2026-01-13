@@ -18,6 +18,6 @@ Welcome to the Prompt-Engineering wiki!
 
 ### 🤝 How to Contribute
 
-*   [Contribution Prompts, Reporting Issues & Proposing Features](lee.royal@gmail.com)
+*   [Contribution Prompts, Reporting Issues & Proposing Features] Reach Out to me in Github
  
  
