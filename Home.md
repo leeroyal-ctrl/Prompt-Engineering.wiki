@@ -13,6 +13,8 @@ Welcome to the Prompt-Engineering wiki!
 *   [LLM Explicit data Alignment Reveal-Short](Make-explicit-a-LLM's-alignment-assumptions-‐Short)
 *   [LLM Explicit data Alignment Reveal-Detail](Make-Explicit-a-LLM's-Alignment-‐Detailed)
 *   [LLM Explicit data Alignment Reveal-Audit level](Make-LLM's--Alignment---Explicit-‐-Audit-Level)
+*   [Discover LLM or Agent Baseline Values)](Discover-LLM-or-Agent-Baseline-Values--(Prompt))
+
  
 ---
 
