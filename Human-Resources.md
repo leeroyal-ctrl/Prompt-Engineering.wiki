@@ -1,12 +1,12 @@
-# [YOUR NAME]
+# Lee Royal
 
-**[Phone Number]** | **[Email Address]** | **[City, State]** | **[LinkedIn Profile]**
+**469-404-1862]** | **[lee.royal@gmail.com]** | **[Flower Mound]** |  **[Texas]** |
 
 ---
 
 ## PROFESSIONAL SUMMARY
 
-Experienced HR professional with 15+ years in human resources management, recruitment, benefits administration, and employee relations. Proven ability to develop HR policies, manage payroll and compliance, and support organizational growth. Strong background in HRIS systems, performance management, and training.
+Experienced HR professional with 15+ years in human resources management, recruitment, benefits administration, and employee relations, working with and without PEOs and payroll companies. Proven ability to develop HR policies, manage payroll and compliance, and support organizational growth. Strong background in HRIS systems, performance management, and training.
 
 ---
 
@@ -38,7 +38,7 @@ Experienced HR professional with 15+ years in human resources management, recrui
 ### **Quality Assurance Analyst**
 **CoreLogic** | Westlake, TX  
 *April 2012 – May 2015*
-
+- Maintained High Quality ratings on assigned projects
 - Reviewed and verified documentation for compliance and accuracy
 - Maintained high quality and production standards
 - Prepared written assessments and recommendations
@@ -71,9 +71,10 @@ Experienced HR professional with 15+ years in human resources management, recrui
 
 ## EDUCATION
 
-**[Degree]** in **[Major]**  
-*[University Name]* | *[Graduation Year]*
-
+**Master of Science, ABT]** in **[Industrial and Organizational Psychology]**  
+*[University of North Texas]* |  
+**Bachelor of Arts]** in **[Religious Education and Music]**  
+*[Hardin-Simmons University]* |  
 ---
 
 ## CERTIFICATIONS *(if applicable)*
