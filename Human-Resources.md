@@ -77,10 +77,4 @@ Experienced HR professional with 15+ years in human resources management, recrui
 *[Hardin-Simmons University]* |  
 ---
 
-## CERTIFICATIONS *(if applicable)*
-
-- [e.g., SHRM-CP, PHR, etc.]
-
----
-
 **References available upon request**
