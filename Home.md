@@ -14,7 +14,7 @@ Welcome to the Prompt-Engineering wiki!
 *   [LLM Explicit data Alignment Reveal-Detail](Make-Explicit-a-LLM's-Alignment-‐Detailed)
 *   [LLM Explicit data Alignment Reveal-Audit level](Make-LLM's--Alignment---Explicit-‐-Audit-Level)
 *   [Discover LLM or Agent Baseline Values)](Discover-LLM-or-Agent-Baseline-Values--(Prompt))
-
+*   [APDS-D Tier Assessment Prompt 2.2](https://github.com/leeroyal-ctrl/Prompt-Engineering/wiki/AIPS%E2%80%90D-DEPLOYMENT-CLASSIFICATION-ASSESSMENT-2.2)
  
 ---
 
